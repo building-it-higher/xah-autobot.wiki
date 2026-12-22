@@ -78,5 +78,6 @@ dao_treasury: none
 cage_cleared_head: e822837eebc4d62ea8b37241a58252f574ace22b
 release_tag: t1-cleared (c4372386ee0bed2d2381e7ce8449b3d11a5e5be7)
 test_totals: cage 180/180, t2_runner 15/15, inherited 282/282
+t2: complete — 516 proposals, 99 allowed / 417 denied, 0 kills
 audit: SOL — findings F1-F7 closed, T1 cleared at e822837
 ```

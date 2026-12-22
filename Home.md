@@ -10,7 +10,7 @@ The XAH Autobot is a no-human-in-the-loop $XAH accumulator that runs only inside
 
 - **T0** source regression — complete (282/282)
 - **T1** cage — **SOL-CLEARED** at commit `e822837` (findings F1–F7 closed across eight audit rounds)
-- **T2** dry-run — **in progress** (live testnet reads, stub signer, ≥7 days / ≥50 proposals; results land here as updates)
+- **T2** dry-run — **complete** (2026-12-22: 7.01 days, 175 ticks, 516 proposals — 99 allowed / 417 denied, 0 kill engagements; full results in [[Testnet Plan]])
 - **T3** live testnet signing — not built
 - **Mainnet** — no. No mainnet signer, no DAO treasury connection; neither is a default next step.
 
